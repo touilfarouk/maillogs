@@ -1,7 +1,7 @@
 #!/bin/bash
 # chmod +x bnrep.sh
 # Run: bash mail_summary_bydate.sh
-# Save cp /root/mail_summary_bydate.txt /home/bneder
+# Save cp /root/mail_summary_bydate.txt /home/user
 
 OUTFILE="$HOME/mail_summary_bydate.txt"
 TMPFILE=$(mktemp)
